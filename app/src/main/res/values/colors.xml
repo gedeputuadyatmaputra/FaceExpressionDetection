@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="biru_sedikitterang">#3232ff</color>
+    <color name="dark_blue">#1976D2</color>
+    <color name="gray">#607D8B</color>
+    <color name="green">#008000</color>
+    <color name="gray_light">#B0BEC5</color>
+    <color name="gray_dark">#455A64</color>
+    <color name="orange">#FF5722</color>
+    <color name="orange_light">#FFAB91</color>
+    <color name="orange_dark">#E64A19</color>
+    <color name="orange_400">#ffa726</color>
+    <color name="colorSubtitle">#757575</color>
+    <color name="colortext">#FFFFFFFF</color>
+    <color name="warna_search">#b7d5ac</color>
+    <color name="brown">#964B00</color>
+    <color name="coklat_terang">#d3a27f</color>
+    <color name="dark_slate_gray">#416165</color>
+    <color name="midnight_green">#0B3948</color>
+    <color name="dark_purple">#32213A</color>
+
+    <color name="bounding_color">#E64A19</color>
+    <color name="navy">#0C1C70</color>
+    <color name="button">#44A1DE</color>
+    <color name="bounding_box_color">#234567</color>
+
+    <color name="bg_welcome">#AEE1FF</color>
+    <color name="txt_wlcm">#FFF5B7</color>
+    <color name="scnd_welcome">#D0E8FF</color>
+
+    <color name="primary">#AEE1FF</color>
+    <color name="ex_primary">#D0E8FF</color>
+    <color name="colorPrimary">#2BFF30</color>
+    <color name="secondary">#FF000000</color>
+</resources>

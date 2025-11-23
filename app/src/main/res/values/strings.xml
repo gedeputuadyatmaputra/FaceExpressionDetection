@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Famo App</string>
+
+    <string name="desc_welcome">Aplikasi untuk deteksi ekspresi wajah seseorang secara realtime dan melalui gambar</string>
+    <string name="welcome_nama_app">Selamat Datang Di
+                                    Famo App</string>
+    <string name="camera">Kamera</string>
+    <string name="gallery">Gallery</string>
+    <string name="scanner">Scan</string>
+    <string name="switchbtn">Switch Camera</string>
+    <string name="backhbtn">Back Activity</string>
+    <string name="klasifikasi">Deteksi Gambar</string>
+
+    <string name="petunjuk">Ambil gambar wajah mu untuk di mendeteksi ekspresimu.</string>
+</resources>
