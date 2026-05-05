@@ -24,10 +24,10 @@ Famo App adalah aplikasi berbasis mobile yang dirancang untuk mendeteksi dan men
 
 ## 📸 Preview Aplikasi
 <p align="center">
-  <img src="Image/Picture1.jpg" width="300"/>
-  <img src="Image/Picture2.jpg" width="300"/>
-  <img src="Image/Picture3.jpg" width="300"/>
-  <img src="Image/Picture4.jpg" width="300"/>
-  <img src="Image/Picture5.jpg" width="300"/>
-  <img src="Image/Picture6.jpg" width="300"/>
+  <img src="Image/Picture1.jpg" width="200"/>
+  <img src="Image/Picture2.jpg" width="200"/>
+  <img src="Image/Picture3.jpg" width="200"/>
+  <img src="Image/Picture4.jpg" width="200"/>
+  <img src="Image/Picture5.jpg" width="200"/>
+  <img src="Image/Picture6.jpg" width="200"/>
 </p>
