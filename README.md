@@ -7,10 +7,9 @@ Famo App adalah aplikasi berbasis mobile yang dirancang untuk mendeteksi dan men
 ## 🚀 Fitur Utama
 
 - 📷 Deteksi wajah secara real-time
-- 😀 Klasifikasi ekspresi (senang, sedih, marah, dll)
-- ⚡ Performa ringan dengan model MobileNet
+- 😀 Klasifikasi ekspresi (senang, sedih, marah, Terkejut, dan Netral)
+- ⚡ Performa ringan dengan model YOLOv8
 - 📱 UI sederhana dan user-friendly
-- 🔄 Integrasi API untuk pemrosesan data
 
 ---
 
@@ -26,4 +25,9 @@ Famo App adalah aplikasi berbasis mobile yang dirancang untuk mendeteksi dan men
 ## 📸 Preview Aplikasi
 <p align="center">
   <img src="Image/Picture1.jpg" width="300"/>
+  <img src="Image/Picture2.jpg" width="300"/>
+  <img src="Image/Picture3.jpg" width="300"/>
+  <img src="Image/Picture4.jpg" width="300"/>
+  <img src="Image/Picture5.jpg" width="300"/>
+  <img src="Image/Picture6.jpg" width="300"/>
 </p>
